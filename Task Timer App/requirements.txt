@@ -1,0 +1,6 @@
+# Task 타이머 앱
+# tkinter는 Python 표준 라이브러리이므로 별도 설치 불필요
+# winsound도 Python 표준 라이브러리 (Windows용)
+
+# 추가 패키지가 필요하지 않습니다.
+# Python 3.x 버전이 필요합니다.
